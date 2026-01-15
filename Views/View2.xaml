@@ -1,0 +1,48 @@
+<UserControl x:Class="TestCleanWpf.Views.View2"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="450" d:DesignWidth="600">
+    <Border BorderBrush="{StaticResource BorderColor}" 
+            BorderThickness="1" 
+            Background="{StaticResource PrimaryBackgroundColor}"
+            Padding="15"
+            CornerRadius="5">
+        <StackPanel>
+            <TextBlock Text="Информация о разработчике" 
+                       FontSize="18" 
+                       FontWeight="Bold" 
+                       Margin="0,0,0,20"/>
+            
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <TextBlock Text="Имя:" Grid.Row="0" Grid.Column="0" Margin="0,0,0,10" FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding DeveloperName}" Grid.Row="0" Grid.Column="1" Margin="0,0,0,10"/>
+                
+                <TextBlock Text="Email:" Grid.Row="1" Grid.Column="0" Margin="0,0,0,10" FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding DeveloperEmail}" Grid.Row="1" Grid.Column="1" Margin="0,0,0,10"/>
+                
+                <TextBlock Text="Телефон:" Grid.Row="2" Grid.Column="0" Margin="0,0,0,10" FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding DeveloperPhone}" Grid.Row="2" Grid.Column="1" Margin="0,0,0,10"/>
+                
+                <TextBlock Text="О себе:" Grid.Row="3" Grid.Column="0" Margin="0,0,0,10" FontWeight="SemiBold"/>
+                <TextBlock Text="{Binding DeveloperInfo}" 
+                           Grid.Row="3" Grid.Column="1" 
+                           Margin="0,0,0,10"
+                           TextWrapping="Wrap"/>
+            </Grid>
+        </StackPanel>
+    </Border>
+</UserControl>
